@@ -76,3 +76,9 @@ Kirsten Croff
 Independent Salesforce Administration and Business Analysis Portfolio Project
 
 December 2026
+## Project Documentation
+
+- [Professional Portfolio Case Study](ApexPoint_Customer_Service_CRM_Portfolio.pdf)
+- [Business Requirements Document (BRD)](ApexPoint_Business_Requirements.pdf)
+- [Technical Configuration Document](ApexPoint_Technical_Configuration.pdf)
+- [User Acceptance Testing (UAT)](ApexPoint_User_Acceptance_Testing.pdf)
